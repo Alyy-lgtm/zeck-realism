@@ -23,17 +23,28 @@ uses all of them is realistic. A video that skips some is not.
 4. **Read every technique file** in `techniques/` — one file per video, plus the
    snow-rally file. Each file lists the techniques in the order the video
    teaches them, with the video's own line for what each one does, and a short
-   Blender note for how to apply it.
-5. **Apply ALL of them.** Work through `techniques/ALL-TECHNIQUES.md` line by
+   Blender note for how to apply it. That includes the new files:
+   `open-loops-storytelling.md` (the script rules),
+   `free-3d-plugins.md` (the 5-plugin stack), `ai-3d-engine.md` (one line
+   builds the shape), and `craft-anything.md` (the self-check loop).
+5. **Write the script with open loops.** Every line of the script must answer
+   something AND open a new question — every line is a question the viewer
+   wants answered. Open a loop ("wait, what?"), close it with a partial
+   answer, and let that answer open the next loop, over and over, until the
+   twist — the final loop. Never answer everything at once. If any line only
+   answers and opens nothing, the script is not finished.
+6. **Apply ALL of them.** Work through `techniques/ALL-TECHNIQUES.md` line by
    line. For each item, write down where in the video it is applied, then apply
    it. If you cannot apply one, say so plainly and explain what is missing —
    do not silently drop it.
-6. **Use the free resources** in `techniques/free-resources.md` for material
+7. **Use the free resources** in `techniques/free-resources.md` for material
    values and assets. Stop guessing material values — copy the real ones.
-7. **Use the Claude tools** in `techniques/claude-tools.md` to work well:
-   write only what is needed, remember the last session, shrink big files
-   before reading them, find the right skill, and safety-check any skill
-   before installing it.
+8. **Use the Claude tools** in `techniques/claude-tools.md` and
+   `techniques/craft-anything.md` to work well: write only what is needed,
+   remember the last session, shrink big files before reading them, find the
+   right skill, safety-check any skill before installing it, and check your
+   own work — build, compare it pixel by pixel to the reference, score it,
+   and loop until it matches.
 
 ## What is NOT in this repo — and must NOT be added
 

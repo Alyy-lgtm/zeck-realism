@@ -23,6 +23,10 @@ place, with the instruction that Claude must use **all** of them.
 | `techniques/3d-website.md` | The 3D website (camper van) — 8 keywords. |
 | `techniques/free-resources.md` | 3 free resources that fix plastic-looking renders. |
 | `techniques/claude-tools.md` | 5 free Claude tools (limits, memory, files, skills, safety). |
+| `techniques/open-loops-storytelling.md` | The script rules — open loops. Every line answers something AND opens a new question. |
+| `techniques/free-3d-plugins.md` | 5 free 3D plugins — the stack: world, control, character, rig, look. |
+| `techniques/ai-3d-engine.md` | A new Rust 3D engine for AI — one short line builds the shape. |
+| `techniques/craft-anything.md` | Craft Anything — the Claude Code plugin that checks its own work (self-check loop). |
 | `skills/zeck-films-duplicate/` | The Zeck video format, structure, and story grammar. |
 | `skills/make-the-film/` | How the film is built, shot by shot (+ tooling). |
 | `skills/earshot/` | Sound — real, never synthesised, never swapped. |
@@ -39,6 +43,10 @@ technique at a time until it looks real:
 - **3D website** — a box → a camper van website with trees, gravel, and lamps.
 - **3 free resources** — plastic renders → real materials (values, textures, tools).
 - **5 free Claude tools** — Claude's limit, memory, files, skills, and safety.
+- **Open loops (seo.bros)** — make a video scientifically impossible to scroll past: open a loop, close it, let the answer open a new one, over and over. Every line of the script = a question.
+- **5 free 3D plugins (@techlite__)** — the stack: MapAnything (world from photos), Blender MCP (Claude controls Blender), Hunyuan 3D (1 photo → character), UniRig (skeleton so it can move), Poly Haven (8K textures + pro lighting).
+- **A new AI 3D engine** — 1.7 MB vs Blender's 953 MB, Rust, built only for AI agents; one short line builds the shape. (The video's own claims.)
+- **Craft Anything (sohail_systems)** — the Claude Code plugin that recreates any website, game or app in Rust — and checks its own work, pixel by pixel, scoring and looping until it matches.
 
 ## How Claude uses it
 
@@ -62,6 +70,8 @@ technique at a time until it looks real:
 ## Sources
 
 - The videos: Denis Holc (@holcdenis) — snow rally, desert race, valley scene,
-  3D website, 3 free resources, 5 free Claude tools.
+  3D website, 3 free resources, 5 free Claude tools. Plus: seo.bros (open
+  loops storytelling), @techlite__ (5 free 3D plugins), sohail_systems (Craft
+  Anything), and the unnamed new AI 3D engine video.
 - The skills: the ZeckFilms skills pack (zeck-films-duplicate, make-the-film,
   earshot) — the same files delivered for the Zeck guide.

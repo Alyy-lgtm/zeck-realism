@@ -4,7 +4,8 @@
 > visible, audible, or structural effect in the video. No skipping. If an item
 > has no effect, the video is not finished.**
 
-35 items: 27 rendering techniques + 3 free resources + 5 Claude tools.
+47 items: 27 rendering techniques + 3 free resources + 6 Claude tools +
+5 free 3D plugins + 1 AI 3D engine + 5 storytelling rules.
 Grouped by family. Name variants are shown — same concept, different video.
 
 ## Rendering techniques (27)
@@ -43,13 +44,34 @@ Grouped by family. Name variants are shown — same concept, different video.
 - [ ] **ambientCG (ambientcg.com)** — Free PBR materials, HDRIs, models. CC0 — free to use without attribution, even commercially.
 - [ ] **Material Maker (materialmaker.org)** — Open-source node-based procedural materials tool (200+ nodes), Substance Painter-like workflow for 0 rupees.
 
-## Claude tools (5) — work better and safely
+## Claude tools (6) — work better and safely
 
 - [ ] **Ponytail** — Claude writes only what you need (fewer tokens, limit lasts longer).
 - [ ] **Claude-Mem** — Remembers the last session, so you don't explain it again.
 - [ ] **Headroom** — Makes big files smaller before Claude reads them.
 - [ ] **Find Skills** — Tell it what you need and it finds the right skill.
 - [ ] **SkillSpector (NVIDIA)** — Safety-checks skills before installing them. Never install a HIGH-risk skill. (Most important.)
+- [ ] **Craft Anything** — Claude Code plugin: point it at any website, game or app and it recreates it in Rust. And it checks its own work — builds, compares pixel by pixel to the original, scores it, and loops until it matches (78% → 89% → 93%). Copy that loop on your own work: render, compare to the reference, score, iterate until it matches.
+
+## Free 3D plugins (5) — the 3D Animation Stack
+
+- [ ] **MapAnything (Meta)** — A few photos → a whole 3D world (instant 3D scene mesh).
+- [ ] **Blender MCP** — Claude controls Blender directly: scenes, props, animations.
+- [ ] **Hunyuan 3D (Tencent)** — 1 photo → a detailed 3D character. Static mesh — it cannot move until it is rigged.
+- [ ] **UniRig** — Gives every character a skeleton (auto-rigging) — pose and animate it.
+- [ ] **Poly Haven** — 8K PBR textures + pro lighting (HDRI). CC0 free — the pro-artist look.
+
+## AI 3D engine (1) — one line builds the shape
+
+- [ ] **New AI 3D engine (unnamed, Rust)** — 1.7 MB vs Blender's 953 MB; open source, built only for AI agents. The AI writes one short line (`mug = cyl | shell | handle`) and the shape builds itself — no long fragile code. (The video's own claims: Claude's cheapest model 4/6 → 6/6 tasks, ~77× faster startup, 13,000+ stars in 6 days, free.)
+
+## Storytelling — open loops (5) — the script rules
+
+- [ ] **Open loops, close loops** — Say something that makes people go "wait, what?" so they stay to find out. Then answer it.
+- [ ] **Every answer opens a NEW loop** — The answer must make them go "wait, what?" again. Over and over — they physically can't leave.
+- [ ] **Every line does TWO jobs** — Every line answers something AND gives something to wonder about. Every line of the short = a question.
+- [ ] **Never answer everything at once** — Each beat closes one loop and opens the next: statement → question → partial answer → new question → … → final hook.
+- [ ] **Retention is the proof** — If the viewer didn't scroll and stayed to the end, it worked.
 
 ## Sources
 
@@ -59,3 +81,7 @@ Grouped by family. Name variants are shown — same concept, different video.
 - `3d-website.md` — V1, 8 keywords (camper van website).
 - `free-resources.md` — V3, 3 free resources.
 - `claude-tools.md` — V4, 5 free Claude tools.
+- `open-loops-storytelling.md` — seo.bros, 5 storytelling rules (open loops).
+- `free-3d-plugins.md` — @techlite__, 5 free 3D plugins (the stack).
+- `ai-3d-engine.md` — new Rust AI 3D engine (unnamed, the video's own claims).
+- `craft-anything.md` — sohail_systems, Craft Anything + the self-check loop.
