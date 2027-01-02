@@ -4,8 +4,8 @@
 > visible, audible, or structural effect in the video. No skipping. If an item
 > has no effect, the video is not finished.**
 
-47 items: 27 rendering techniques + 3 free resources + 6 Claude tools +
-5 free 3D plugins + 1 AI 3D engine + 5 storytelling rules.
+52 items: 27 rendering techniques + 3 free resources + 6 Claude tools +
+5 free 3D plugins + 1 AI 3D engine + 5 storytelling rules + 5 real-SFX tools.
 Grouped by family. Name variants are shown — same concept, different video.
 
 ## Rendering techniques (27)
@@ -73,6 +73,14 @@ Grouped by family. Name variants are shown — same concept, different video.
 - [ ] **Never answer everything at once** — Each beat closes one loop and opens the next: statement → question → partial answer → new question → … → final hook.
 - [ ] **Retention is the proof** — If the viewer didn't scroll and stayed to the end, it worked.
 
+## Real SFX (5) — real sounds, on the exact frame
+
+- [ ] **Openverse** — Find real CC0 sounds: search the free API (`license=cc0`, no key), download the files. No attribution needed for CC0.
+- [ ] **Earshot** — Check the fit: `listen` scores each downloaded sound against a plain description, because Claude can't hear. If nothing fits, `forge` renders it in code.
+- [ ] **Real SFX** — Put it on the frame: reads the timeline, places each sound on its exact frame, keeps voice and music, ducks the effects while you're talking. Ships with 78 CC0 UI sounds.
+- [ ] **Sound libraries** — Freesound (check each sound's license), Pixabay, Mixkit — free, real recorded sounds when Openverse has nothing.
+- [ ] **Audacity** — Mix it: music bed under SFX at all times, duck music under the voice AND under the SFX. SFX sparse, loudest at the twist. Frame-exact sync — audio in real time with everything.
+
 ## Sources
 
 - `desert-race-nitro.md` — V5, 12 words (Mad Max desert race).
@@ -85,3 +93,4 @@ Grouped by family. Name variants are shown — same concept, different video.
 - `free-3d-plugins.md` — @techlite__, 5 free 3D plugins (the stack).
 - `ai-3d-engine.md` — new Rust AI 3D engine (unnamed, the video's own claims).
 - `craft-anything.md` — sohail_systems, Craft Anything + the self-check loop.
+- `real-sfx.md` — the real-SFX tools (Openverse, Earshot, Real SFX, libraries, Audacity), added Jan 2, 2027 on Alyy's order.

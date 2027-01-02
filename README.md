@@ -27,6 +27,7 @@ place, with the instruction that Claude must use **all** of them.
 | `techniques/free-3d-plugins.md` | 5 free 3D plugins — the stack: world, control, character, rig, look. |
 | `techniques/ai-3d-engine.md` | A new Rust 3D engine for AI — one short line builds the shape. |
 | `techniques/craft-anything.md` | Craft Anything — the Claude Code plugin that checks its own work (self-check loop). |
+| `techniques/real-sfx.md` | Real SFX — where the real sounds come from (Openverse → Earshot → Real SFX), the free libraries, and the mix rules. Added Jan 2, 2027 on Alyy's order. |
 | `skills/zeck-films-duplicate/` | The Zeck video format, structure, and story grammar. |
 | `skills/make-the-film/` | How the film is built, shot by shot (+ tooling). |
 | `skills/earshot/` | Sound — real, never synthesised, never swapped. |
@@ -51,7 +52,8 @@ technique at a time until it looks real:
 ## How Claude uses it
 
 1. Read `CLAUDE.md` first.
-2. Read the skills (format, craft, sound).
+2. Read the skills (format, craft, sound) — and `techniques/real-sfx.md`
+   for where the real sounds come from.
 3. Read every technique file.
 4. Apply **all** of them to the video — work through
    `techniques/ALL-TECHNIQUES.md` line by line, and do not skip any.
@@ -65,7 +67,11 @@ technique at a time until it looks real:
   video looks like, not where it renders.
 - **No creepy content.** Nothing scary or disturbing. Bright, fun, realistic.
 - **Nothing invented.** Every technique, resource, and tool in here comes from
-  the videos or the skills. Nothing added.
+  the videos or the skills. Nothing added — **except one, on Alyy's order
+  (Jan 2, 2027):** the real-SFX tools in `techniques/real-sfx.md`
+  (Openverse, Real SFX, the free libraries, Audacity) — the SFX source for
+  Zeck videos. The 8-bit synth tools are NOT in this repo — Zeck sound is
+  real, never synthesised.
 
 ## Sources
 

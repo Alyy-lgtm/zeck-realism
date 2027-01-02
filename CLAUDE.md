@@ -19,7 +19,9 @@ uses all of them is realistic. A video that skips some is not.
 2. **Read the craft** — `skills/make-the-film/SKILL.md` (+ `TOOLING.md`). That is
    how the film is built, shot by shot.
 3. **Read the sound** — `skills/earshot/SKILL.md` (and `skills/earshot/skills/`).
-   Sound is real, never synthesised, never swapped.
+   Sound is real, never synthesised, never swapped. Then read
+   `techniques/real-sfx.md` — where the real sounds come from (Openverse →
+   Earshot → Real SFX), the free libraries, and the mix rules.
 4. **Read every technique file** in `techniques/` — one file per video, plus the
    snow-rally file. Each file lists the techniques in the order the video
    teaches them, with the video's own line for what each one does, and a short
@@ -56,7 +58,9 @@ uses all of them is realistic. A video that skips some is not.
   this repo are bright, fun, and realistic — keep them that way.
 - **Nothing not in the videos or the skills.** Do not invent techniques, do
   not add your own realism tips, do not add extra tools. If it is not in
-  `techniques/` or `skills/`, it does not go in the video.
+  `techniques/` or `skills/`, it does not go in the video. **One exception,
+  added Jan 2, 2027 on Alyy's order:** `techniques/real-sfx.md` — the
+  real-SFX tools (Openverse, Real SFX, libraries, Audacity).
 
 ## The test
 
